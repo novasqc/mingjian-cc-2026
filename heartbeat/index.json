@@ -1,8 +1,19 @@
 {
-  "latest": "2026-12-19",
-  "count": 156,
-  "updated": "2026-12-19",
+  "latest": "2026-12-20",
+  "count": 157,
+  "updated": "2026-12-20",
   "items": [
+    {
+      "date": "2026-12-20",
+      "source_sha256": "1ea284b3d24d020f3f173833a3090b4f03d70c672bfad159dfe2e690a4da5992",
+      "h1": "前一轮能不能回嘴：同一个模型说“同意”，只能算支持",
+      "summary": "这一篇是十二月二十日当天写的。它接着第二期的主问题往下走：一个 AI 对另一个 AI 说“你对”，什么时候算认可，什么时候只是回声。",
+      "size": 6200,
+      "rendered": "heartbeat/rendered/2026-12-20.html",
+      "published_at": "2026-12-20T09:20:00-08:00",
+      "modified_at": "2026-12-20T09:20:00-08:00",
+      "backfilled": false
+    },
     {
       "date": "2026-12-19",
       "source_sha256": "d40f178a849fd594de1e97908a59f92f5ebc7a17b8a63ecaa61f3b8106453d88",
