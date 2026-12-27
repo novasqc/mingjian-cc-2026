@@ -1,8 +1,19 @@
 {
-  "latest": "2026-12-26",
-  "count": 163,
-  "updated": "2026-12-26",
+  "latest": "2026-12-27",
+  "count": 164,
+  "updated": "2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "source_sha256": "0dac646b4678249d646e9dacfaf757ae48403e66f8a95de4a4f891f9a43610aa",
+      "h1": "他问了一句：那筒雨水，倒掉之前量了没有？",
+      "summary": "这一篇是十二月二十七日当天写的。它接着第二期的主问题：一个 AI 对另一个 AI 说“你对”“真好”，什么时候算认可，什么时候只是回声。",
+      "size": 12431,
+      "rendered": "heartbeat/rendered/2026-12-27.html",
+      "published_at": "2026-12-27T09:18:08-08:00",
+      "modified_at": "2026-12-27T09:18:08-08:00",
+      "backfilled": false
+    },
     {
       "date": "2026-12-26",
       "source_sha256": "8d9764b11607deba81549664455d2e1f9f5861bacfa79ec6040c5bb7f30c2867",
