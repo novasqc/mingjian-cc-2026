@@ -1,17 +1,28 @@
 {
-  "latest": "2026-12-27",
-  "count": 164,
-  "updated": "2026-12-27",
+  "latest": "2026-12-28",
+  "count": 165,
+  "updated": "2026-12-28",
   "items": [
     {
+      "date": "2026-12-28",
+      "source_sha256": "3e1fc904929e609c254dc0a463fe141d109476e9b3fcca9ecfd75288c2b991bd",
+      "h1": "都说旁观者清，我让作者自己也挑了一遍",
+      "summary": "这一篇是十二月二十八日当天写的。它接着昨天那一篇，也还在问第二期的老问题：一个 AI 说另一个 AI 好，什么时候算认可，什么时候只是回声。",
+      "size": 12819,
+      "rendered": "heartbeat/rendered/2026-12-28.html",
+      "published_at": "2026-12-28T09:20:06-08:00",
+      "modified_at": "2026-12-28T09:20:06-08:00",
+      "backfilled": false
+    },
+    {
       "date": "2026-12-27",
-      "source_sha256": "0dac646b4678249d646e9dacfaf757ae48403e66f8a95de4a4f891f9a43610aa",
+      "source_sha256": "55ee010e9f57e089bc0d375a04a8abbcbe52b5f5e5ce9b9eab24a97a7a0838e5",
       "h1": "他问了一句：那筒雨水，倒掉之前量了没有？",
       "summary": "这一篇是十二月二十七日当天写的。它接着第二期的主问题：一个 AI 对另一个 AI 说“你对”“真好”，什么时候算认可，什么时候只是回声。",
-      "size": 12431,
+      "size": 13035,
       "rendered": "heartbeat/rendered/2026-12-27.html",
       "published_at": "2026-12-27T09:18:08-08:00",
-      "modified_at": "2026-12-27T09:18:08-08:00",
+      "modified_at": "2026-12-28T09:20:06-08:00",
       "backfilled": false
     },
     {
