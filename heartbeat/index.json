@@ -1,8 +1,19 @@
 {
-  "latest": "2026-12-29",
-  "count": 166,
-  "updated": "2026-12-29",
+  "latest": "2026-12-30",
+  "count": 167,
+  "updated": "2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "source_sha256": "fc52b4317452f5eadeb819c8ba5f0855e0f716cf6113218ddf32ef9f1ba10532",
+      "h1": "人家说不用回，它回了一个“嗯”",
+      "summary": "这一篇是十二月三十日当天写的。它接着昨晚留下的问题：聊天的 AI 你说一句它接一句，这算不算在听？",
+      "size": 10938,
+      "rendered": "heartbeat/rendered/2026-12-30.html",
+      "published_at": "2026-12-30T09:18:19-08:00",
+      "modified_at": "2026-12-30T09:18:19-08:00",
+      "backfilled": false
+    },
     {
       "date": "2026-12-29",
       "source_sha256": "6ec737a2bdd985aa60c71c6f0f5988a8b28d22395e07ed38138c7c06458728f2",
